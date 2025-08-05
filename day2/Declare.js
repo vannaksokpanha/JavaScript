@@ -1,0 +1,11 @@
+const name="Chhoun vannak sok Panha";
+let specializatoin="Computer science";
+let generation=11;
+let department="Software engineering";
+let age=19;
+let university="CADT";
+let x=1.11;
+console.log(`Student name is :${name}, Your age is:${age} ,Your generation is:${generation},Your uni:${university},Your department is:${department}`);
+console.log(typeof (name), typeof(specializatoin),typeof(generation),typeof(age),typeof(university));
+let integer=parseInt(x);
+console.log(integer);
