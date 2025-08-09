@@ -1,0 +1,22 @@
+#countt{
+    text-align: center;
+    display: block;
+    font-size: 10em;
+    font-family: monospace;
+    color: rgb(227, 12, 134);
+}
+#container{
+    text-align: center;
+}
+.button{
+    padding: 10px 20px;
+    font-size:1.5em;
+    color: bisque;
+    background-color: blueviolet;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.15s ;
+}
+.button:hover{
+    background-color: brown;
+}
